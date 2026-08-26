@@ -2,7 +2,7 @@ import pandas as pd
 import altair as alt
 import streamlit as st
 
-st.set_page_config(page_title="Coursiv Finance Dashboard v2", layout="wide")
+st.set_page_config(page_title="Product X Finance Dashboard v2", layout="wide")
 
 # ---------------------------------------------------------------------------
 # DATA
@@ -32,7 +32,7 @@ def agg(g: pd.DataFrame) -> pd.DataFrame:
 # HEADER + DATA QUALITY NOTE
 # ---------------------------------------------------------------------------
 
-st.title("Coursiv — Finance Dashboard")
+st.title("Product X — Finance Dashboard")
 st.info(
     "**Dashboard period:** Oct–Dec 2025. "
     "**Data quality note:** Mar–Sep 2025 contains an anomalous payout pattern and is excluded from core KPI analysis. "

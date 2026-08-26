@@ -1,6 +1,6 @@
 # interactive-finance-dashboard
 
-Interactive finance dashboard for Coursiv subscription data — personal case study project.
+Interactive finance dashboard for Product X subscription data — personal case study project.
 
 ## What it does
 
